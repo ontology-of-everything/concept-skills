@@ -55,7 +55,9 @@
         "architect-frontend-feature-first",
         "architect-frontend-feature-first-cn",
         "architect-frontend-fsd",
-        "architect-frontend-fsd-cn"
+        "architect-frontend-fsd-cn",
+        "rs-arch",
+        "rs-arch-cn"
       ]
     },
     {
@@ -64,6 +66,14 @@
       "skills": [
         "agent-dx-cli",
         "agent-dx-cli-cn"
+      ]
+    },
+    {
+      "title": "Interface Design",
+      "description": "Design product interfaces with reusable components.",
+      "skills": [
+        "component-first-ui",
+        "component-first-ui-cn"
       ]
     }
   ]

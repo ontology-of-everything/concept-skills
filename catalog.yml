@@ -35,6 +35,11 @@ domains:
     name_zh: 面向智能体的 CLI 工程
     description: Predictable, defensible CLI design, review, and refactoring.
     description_zh: 以可预测性、纵深防御和上下文效率指导 CLI 设计、审查与重构。
+  interface-design:
+    name: Interface Design
+    name_zh: 界面设计
+    description: Design product interfaces with reusable components.
+    description_zh: 用可复用组件设计产品界面。
 skills:
 - id: simplify-java
   path: skills/en/simplify-java
@@ -614,6 +619,66 @@ skills:
     - software-architecture
     - frontend
     - feature-sliced-design
+- id: rs-arch
+  path: skills/en/rs-arch
+  display_name: Rust / Axum Modular Monolith Architecture Principles & Engineering Baseline
+  display_name_zh: Rust / Axum 模块化单体架构原则与工程基线
+  domain: software-architecture
+  summary: Use before designing, implementing, or refactoring a Rust / Axum modular monolith. Aligns Workspace dependency graph, type-driven modeling, stateless decoupling, bounded I/O, low reader load, and compile-time/CI gates.
+  summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
+  version: 0.1.4
+  agents:
+  - cursor
+  - claude-code
+  - codex
+  - openclaw
+  marketplaces:
+  - skills-sh
+  - skillsmp
+  - clawhub
+  distribution: direct-skill
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  language: en
+  translation_of: rs-arch-cn
+  clawhub:
+    categories:
+    - development
+    - knowledge
+    topics:
+    - rust
+    - axum
+    - software-architecture
+    - modular-monolith
+- id: rs-arch-cn
+  path: skills/zh-CN/rs-arch-cn
+  display_name: Rust / Axum 模块化单体架构原则与工程基线
+  display_name_zh: Rust / Axum 模块化单体架构原则与工程基线
+  domain: software-architecture
+  summary: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
+  summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
+  version: 0.1.4
+  agents:
+  - cursor
+  - claude-code
+  - codex
+  - openclaw
+  marketplaces:
+  - skills-sh
+  - skillsmp
+  - clawhub
+  distribution: direct-skill
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  language: zh-CN
+  translation_of: rs-arch
+  clawhub:
+    categories:
+    - development
+    - knowledge
+    topics:
+    - rust
+    - axum
+    - software-architecture
+    - modular-monolith
 - id: agent-dx-cli
   path: skills/en/agent-dx-cli
   display_name: Agent DX CLI
@@ -682,3 +747,33 @@ skills:
     - cli-contracts
     - code-review
     - refactoring
+- id: component-first-ui
+  path: skills/en/component-first-ui
+  display_name: Component-first UI design
+  display_name_zh: 组件优先的界面设计
+  domain: interface-design
+  summary: Design or revise product interfaces by defining shared styles, building reusable components, and composing pages from named components.
+  summary_zh: 从基础样式开始，定义共享组件，再按名称复用组件组装页面。适用于产品界面设计与改版。
+  version: 0.1.0
+  agents: [codex]
+  marketplaces: []
+  distribution: direct-skill
+  language: en
+  translation_of: component-first-ui-cn
+  clawhub:
+    enabled: false
+- id: component-first-ui-cn
+  path: skills/zh-CN/component-first-ui-cn
+  display_name: 组件优先的界面设计
+  display_name_zh: 组件优先的界面设计
+  domain: interface-design
+  summary: 从基础样式开始，定义共享组件，再按名称复用组件组装页面。适用于产品界面设计与改版。
+  summary_zh: 从基础样式开始，定义共享组件，再按名称复用组件组装页面。适用于产品界面设计与改版。
+  version: 0.1.0
+  agents: [codex]
+  marketplaces: []
+  distribution: direct-skill
+  language: zh-CN
+  translation_of: component-first-ui
+  clawhub:
+    enabled: false
