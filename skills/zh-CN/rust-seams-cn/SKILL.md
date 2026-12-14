@@ -1,14 +1,14 @@
 ---
-name: rs-arch-cn
+name: rust-seams-cn
 description: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
 disable-model-invocation: true
 metadata:
   language: zh-CN
-  translation_of: rs-arch
-  version: "0.1.4"
+  translation_of: rust-seams
+  version: "0.1.0"
 ---
 
-# Rust / Axum 模块化单体架构原则与工程基线
+# Rust Seams：Axum 模块化单体架构原则与工程基线
 
 ## 1. 先倒推，再动手
 

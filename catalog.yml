@@ -619,14 +619,14 @@ skills:
     - software-architecture
     - frontend
     - feature-sliced-design
-- id: rs-arch
-  path: skills/en/rs-arch
-  display_name: Rust / Axum Modular Monolith Architecture Principles & Engineering Baseline
-  display_name_zh: Rust / Axum 模块化单体架构原则与工程基线
+- id: rust-seams
+  path: skills/en/rust-seams
+  display_name: "Rust Seams: Modular Monolith Architecture Principles & Engineering Baseline"
+  display_name_zh: Rust Seams：Axum 模块化单体架构原则与工程基线
   domain: software-architecture
   summary: Use before designing, implementing, or refactoring a Rust / Axum modular monolith. Aligns Workspace dependency graph, type-driven modeling, stateless decoupling, bounded I/O, low reader load, and compile-time/CI gates.
   summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
-  version: 0.1.4
+  version: 0.1.0
   agents:
   - cursor
   - claude-code
@@ -639,7 +639,7 @@ skills:
   distribution: direct-skill
   clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
   language: en
-  translation_of: rs-arch-cn
+  translation_of: rust-seams-cn
   clawhub:
     categories:
     - development
@@ -649,14 +649,14 @@ skills:
     - axum
     - software-architecture
     - modular-monolith
-- id: rs-arch-cn
-  path: skills/zh-CN/rs-arch-cn
-  display_name: Rust / Axum 模块化单体架构原则与工程基线
-  display_name_zh: Rust / Axum 模块化单体架构原则与工程基线
+- id: rust-seams-cn
+  path: skills/zh-CN/rust-seams-cn
+  display_name: Rust Seams：Axum 模块化单体架构原则与工程基线
+  display_name_zh: Rust Seams：Axum 模块化单体架构原则与工程基线
   domain: software-architecture
   summary: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
   summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
-  version: 0.1.4
+  version: 0.1.0
   agents:
   - cursor
   - claude-code
@@ -669,7 +669,7 @@ skills:
   distribution: direct-skill
   clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
   language: zh-CN
-  translation_of: rs-arch
+  translation_of: rust-seams
   clawhub:
     categories:
     - development

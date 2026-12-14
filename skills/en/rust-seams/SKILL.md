@@ -1,14 +1,14 @@
 ---
-name: rs-arch
+name: rust-seams
 description: Use before designing, implementing, or refactoring a Rust / Axum modular monolith. Aligns Workspace dependency graph, type-driven modeling, stateless decoupling, bounded I/O, low reader load, and compile-time/CI gates.
 disable-model-invocation: true
 metadata:
   language: en
-  translation_of: rs-arch-cn
-  version: "0.1.4"
+  translation_of: rust-seams-cn
+  version: "0.1.0"
 ---
 
-# Rust / Axum Modular Monolith Architecture Principles & Engineering Baseline
+# Rust Seams: Modular Monolith Architecture Principles & Engineering Baseline
 
 ## 1. Design backwards first
 
