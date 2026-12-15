@@ -5,7 +5,7 @@ disable-model-invocation: true
 metadata:
   language: en
   translation_of: rust-seams-cn
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Rust Seams: Modular Monolith Architecture Principles & Engineering Baseline
@@ -13,11 +13,11 @@ metadata:
 ## 1. Design backwards first
 
 - **Expose risks before coding**: Invert First—derive structure backwards from failure modes, invariants, concurrency hazards, and external contracts.
-- **Strip technical complexity out of business domains**: Split shared technical capabilities into focused `primitives` sub-crates (real reuse ≥ 2) and keep module adapters Thin Glue; leverage mature ecosystem components instead of hacking frameworks.
+- **Strip technical complexity out of business domains**: Split shared technical capabilities into focused `primitives/*` (or `kit/*`) sub-crates (real reuse ≥ 2) and keep module adapters Thin Glue; leverage mature ecosystem components instead of hacking frameworks.
 
 ## 2. Seams, abstractions & modeling
 
-- **Lock module seams with the compiler**: Enforce Workspace direction `server → adapters → core`, default to `pub(crate)` with a minimal `pub` surface, and keep `core` pure with zero I/O.
+- **Lock module seams with the compiler**: Keep Workspace dependencies strictly inward (e.g. `server/worker → protocols/adapters → modules → domain`, with outer layers and module adapters consuming `primitives/*` or `kit/*` on demand), default to `pub(crate)` with a minimal `pub` surface, and keep `domain` pure with zero I/O.
 - **Keep abstractions right-sized and transactions explicit**: Define narrow capability Ports only at I/O boundaries (static dispatch first) and pass transaction scopes explicitly; use DDD for complex write paths, Transaction Script for supporting domains, and direct Read Model queries for reads. Keep boring code when it is clear and local; distrust indirection that removes neither branches nor invalid states.
 - **Eliminate invalid states with types and ratchet comprehension with concepts**: Parse, Don't Validate at boundaries; use Newtypes / ADTs / Typestate, SSOT, small aggregates, ownership-first, and Single Writer internally. Avoid scattered `private` helpers—elevate implicit rules into explicit domain concepts and types (Ubiquitous Language) as a ratchet for comprehension and safe reuse.
 

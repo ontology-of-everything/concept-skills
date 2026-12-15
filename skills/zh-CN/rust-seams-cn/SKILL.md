@@ -5,7 +5,7 @@ disable-model-invocation: true
 metadata:
   language: zh-CN
   translation_of: rust-seams
-  version: "0.1.0"
+  version: "0.1.2"
 ---
 
 # Rust Seams：Axum 模块化单体架构原则与工程基线
@@ -13,11 +13,11 @@ metadata:
 ## 1. 先倒推，再动手
 
 - **编码前先暴露风险**：采用 Invert First，从失败模式、不变量、并发冲突与外部契约倒推结构。
-- **把技术复杂度剥离出业务域**：先将通用技术能力拆成独立的 `primitives` 子 crate（真实复用 ≥ 2），业务适配层保持 Thin Glue；复用成熟生态，不魔改框架。
+- **把技术复杂度剥离出业务域**：先将通用技术能力拆成独立的 `primitives/*`（或 `kit/*`）子 crate（真实复用 ≥ 2），业务适配层保持 Thin Glue；复用成熟生态，不魔改框架。
 
 ## 2. 边界、抽象与建模
 
-- **用编译器锁死模块边界**：Workspace 保持 `server → adapters → core`，默认 `pub(crate)`、最小 `pub` 公开面，`core` 纯函数零 I/O。
+- **用编译器锁死模块边界**：Workspace 依赖严格向内（如 `server/worker → protocols/adapters → modules → domain`，外层与模块适配按需依赖 `primitives/*` 或 `kit/*`），默认 `pub(crate)`、最小 `pub` 公开面，`domain` 纯函数零 I/O。
 - **保持抽象克制与事务显式**：仅在 I/O 边界按能力定义小粒度 Port（静态分发优先），事务边界显式入参；复杂写路径用 DDD，辅助域用 Transaction Script，只读直查 Read Model。清晰局部的直白代码（boring code）直接保留，警惕不消除分支或非法状态的间接层。
 - **用类型消灭非法状态、用概念固化认知与复用**：边界 Parse, Don't Validate，内部用 Newtype / ADT / Typestate、SSOT、小聚合、所有权优先与 Single Writer。拒绝零散 `private` 辅助方法，将隐性规则升格为显式领域概念与类型（Ubiquitous Language），作为认知与安全复用的棘轮。
 

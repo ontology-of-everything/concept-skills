@@ -5,6 +5,11 @@ domains:
     name_zh: 代码维护
     description: Simplify Java / Spring Boot code while preserving behavior and useful boundaries.
     description_zh: 保留行为与有用边界，简化 Java / Spring Boot 代码。
+  code-readability:
+    name: Code Readability
+    name_zh: 代码可读性
+    description: Find what makes code hard to follow and improve it while preserving behavior.
+    description_zh: 定位阅读障碍，在保持行为不变的前提下改善代码可读性。
   concept-design:
     name: Concept design
     name_zh: 概念设计
@@ -75,6 +80,36 @@ skills:
     enabled: true
     categories: [development]
     topics: [java, spring-boot, code-simplification, refactoring]
+- id: code-readability
+  path: skills/en/code-readability
+  display_name: Code Readability
+  display_name_zh: 代码可读性
+  domain: code-readability
+  summary: Review or improve code readability. Identify what makes code hard to follow and choose changes that preserve behavior.
+  summary_zh: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
+  version: 0.1.0
+  agents: [codex]
+  marketplaces: []
+  distribution: direct-skill
+  language: en
+  translation_of: code-readability-cn
+  clawhub:
+    enabled: false
+- id: code-readability-cn
+  path: skills/zh-CN/code-readability-cn
+  display_name: 代码可读性
+  display_name_zh: 代码可读性
+  domain: code-readability
+  summary: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
+  summary_zh: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
+  version: 0.1.0
+  agents: [codex]
+  marketplaces: []
+  distribution: direct-skill
+  language: zh-CN
+  translation_of: code-readability
+  clawhub:
+    enabled: false
 - id: concept-model
   path: skills/en/concept-model
   display_name: Working with Concept Modeling
@@ -626,7 +661,7 @@ skills:
   domain: software-architecture
   summary: Use before designing, implementing, or refactoring a Rust / Axum modular monolith. Aligns Workspace dependency graph, type-driven modeling, stateless decoupling, bounded I/O, low reader load, and compile-time/CI gates.
   summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
-  version: 0.1.0
+  version: 0.1.2
   agents:
   - cursor
   - claude-code
@@ -656,7 +691,7 @@ skills:
   domain: software-architecture
   summary: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
   summary_zh: 在 Rust / Axum 模块化单体的设计、实现或重构前使用。对齐 Workspace 依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与编译期/CI 门禁。
-  version: 0.1.0
+  version: 0.1.2
   agents:
   - cursor
   - claude-code
@@ -677,6 +712,66 @@ skills:
     topics:
     - rust
     - axum
+    - software-architecture
+    - modular-monolith
+- id: java-seams
+  path: skills/en/java-seams
+  display_name: "Java Seams: Spring Boot Modular Monolith Architecture Principles & Engineering Baseline"
+  display_name_zh: Java Seams：Spring Boot 模块化单体架构原则与工程基线
+  domain: software-architecture
+  summary: Use before designing, implementing, or refactoring a Java / Spring Boot modular monolith. Aligns module dependency graph, type-driven modeling, stateless decoupling, bounded I/O, low reader load, and ArchUnit/CI gates.
+  summary_zh: 在 Java / Spring Boot 模块化单体的设计、实现或重构前使用。对齐模块依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与 ArchUnit/CI 门禁。
+  version: 0.1.1
+  agents:
+  - cursor
+  - claude-code
+  - codex
+  - openclaw
+  marketplaces:
+  - skills-sh
+  - skillsmp
+  - clawhub
+  distribution: direct-skill
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  language: en
+  translation_of: java-seams-cn
+  clawhub:
+    categories:
+    - development
+    - knowledge
+    topics:
+    - java
+    - spring-boot
+    - software-architecture
+    - modular-monolith
+- id: java-seams-cn
+  path: skills/zh-CN/java-seams-cn
+  display_name: Java Seams：Spring Boot 模块化单体架构原则与工程基线
+  display_name_zh: Java Seams：Spring Boot 模块化单体架构原则与工程基线
+  domain: software-architecture
+  summary: 在 Java / Spring Boot 模块化单体的设计、实现或重构前使用。对齐模块依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与 ArchUnit/CI 门禁。
+  summary_zh: 在 Java / Spring Boot 模块化单体的设计、实现或重构前使用。对齐模块依赖图、类型驱动建模、无状态解耦、有界 I/O、低阅读负荷与 ArchUnit/CI 门禁。
+  version: 0.1.1
+  agents:
+  - cursor
+  - claude-code
+  - codex
+  - openclaw
+  marketplaces:
+  - skills-sh
+  - skillsmp
+  - clawhub
+  distribution: direct-skill
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  language: zh-CN
+  translation_of: java-seams
+  clawhub:
+    categories:
+    - development
+    - knowledge
+    topics:
+    - java
+    - spring-boot
     - software-architecture
     - modular-monolith
 - id: agent-dx-cli

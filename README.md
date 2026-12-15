@@ -87,6 +87,7 @@ Each skill has an English name and a `-cn` edition. Install with the command abo
 | Skill | Purpose | Version |
 | --- | --- | --- |
 | [Java Code Simplification](skills/en/simplify-java/SKILL.md) | Simplify Java / Spring Boot code while preserving behavior and useful boundaries. | 0.2.1 |
+| [Code Readability](skills/en/code-readability/SKILL.md) | Find what makes code hard to follow and improve it while preserving behavior. | 0.1.0 (publication deferred) |
 | [Working with Concept Modeling](skills/en/concept-model/SKILL.md) | Define independent functionality with concepts and coordinate them with synchronization rules. | 1.2.0 |
 | [Concept design](skills/en/concept-design/SKILL.md) | Define independent functionality with concepts and coordinate them with synchronization rules. | 2.6.0 |
 | [Data Knowledge Architect](skills/en/data-knowledge-architect/SKILL.md) | Model the business meaning of data, facts, dimensions, and relations. | 1.1.0 |
@@ -96,7 +97,8 @@ Each skill has an English name and a `-cn` edition. Install with the command abo
 | [C4 Software Architecture Model](skills/en/architect-4c/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.0 |
 | [Feature-first frontend architecture](skills/en/architect-frontend-feature-first/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.0 |
 | [Feature-Sliced Design for frontends](skills/en/architect-frontend-fsd/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.0 |
-| [Rust Seams: Modular Monolith Architecture Principles & Engineering Baseline](skills/en/rust-seams/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.0 |
+| [Rust Seams: Modular Monolith Architecture Principles & Engineering Baseline](skills/en/rust-seams/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.2 |
+| [Java Seams: Spring Boot Modular Monolith Architecture Principles & Engineering Baseline](skills/en/java-seams/SKILL.md) | Core concepts, definitions, principles, and common mistakes in software architecture models. | 0.1.1 |
 | [Agent DX CLI](skills/en/agent-dx-cli/SKILL.md) | Predictable, defensible CLI design, review, and refactoring. | 0.4.3 |
 | [Component-first UI design](skills/en/component-first-ui/SKILL.md) | Design product interfaces with reusable components. | 0.1.0 (publication deferred) |
 

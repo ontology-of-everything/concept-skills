@@ -11,6 +11,14 @@
       ]
     },
     {
+      "title": "Code Readability",
+      "description": "Find what makes code hard to follow and improve it while preserving behavior.",
+      "skills": [
+        "code-readability",
+        "code-readability-cn"
+      ]
+    },
+    {
       "title": "Concept design",
       "description": "Define independent functionality with concepts and coordinate them with synchronization rules.",
       "skills": [
@@ -57,7 +65,9 @@
         "architect-frontend-fsd",
         "architect-frontend-fsd-cn",
         "rust-seams",
-        "rust-seams-cn"
+        "rust-seams-cn",
+        "java-seams",
+        "java-seams-cn"
       ]
     },
     {
