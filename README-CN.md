@@ -73,6 +73,7 @@ python3 skills/zh-CN/concept-design-cn/scripts/concept_map.py <项目根> --outp
 
 | 技能 | 范围 |
 | --- | --- |
+| `replica-domain-cn` | 从可观察行为推导领域模型，以六边形架构承载，按行为等价性验收。 |
 | `data-knowledge-architect-cn` | 数据、事实、维度和关系的业务含义。 |
 | `personal-knowledge-architect-cn` | 从原文抽出可复用的方法、场景和实体。 |
 | `read-it-reframe-it-own-it-cn` | 在一个学习目标和一个框架下建立知识树。 |
@@ -81,13 +82,14 @@ python3 skills/zh-CN/concept-design-cn/scripts/concept_map.py <项目根> --outp
 | `architect-frontend-feature-first-cn` | 功能优先的前端：能力归属和跨功能边界。 |
 | `architect-frontend-fsd-cn` | Feature-Sliced Design：层、切片、片段、公开接口和依赖边界。 |
 | `agent-dx-cli-cn` | 设计、审查和重构面向智能体的 CLI，并用可执行证据评分。 |
+| `product-taste-cn` | 从用户目标和必要约束出发，用 27 条原则指导从零设计、整体改版与细节打磨。仅点名调用，Codex 用 `$product-taste-cn`，Cursor 用 `/product-taste-cn`。 |
 
 <!-- skill-catalog:start -->
 
 | 技能 | 用途 | 版本 |
 | --- | --- | --- |
 | [Java 代码简化](skills/zh-CN/simplify-java-cn/SKILL.md) | 保留行为与有用边界，简化 Java / Spring Boot 代码。 | 0.2.1 |
-| [代码可读性](skills/zh-CN/code-readability-cn/SKILL.md) | 定位阅读障碍，在保持行为不变的前提下改善代码可读性。 | 0.1.0（暂缓发布） |
+| [代码可读性](skills/zh-CN/code-readability-cn/SKILL.md) | 定位阅读障碍，在保持行为不变的前提下改善代码可读性。 | 0.1.1 |
 | [以概念建模的方式开展工作](skills/zh-CN/concept-model-cn/SKILL.md) | 用概念定义独立功能，用同步规则定义概念之间的协作。 | 1.2.0 |
 | [概念设计](skills/zh-CN/concept-design-cn/SKILL.md) | 用概念定义独立功能，用同步规则定义概念之间的协作。 | 2.6.0 |
 | [数据知识架构师](skills/zh-CN/data-knowledge-architect-cn/SKILL.md) | 定义数据、事实、维度与关系的业务含义。 | 1.1.0 |
@@ -99,8 +101,10 @@ python3 skills/zh-CN/concept-design-cn/scripts/concept_map.py <项目根> --outp
 | [前端 Feature-Sliced Design](skills/zh-CN/architect-frontend-fsd-cn/SKILL.md) | 软件架构模型的核心概念、定义、原则与常见误用。 | 0.1.0 |
 | [Rust Seams：Axum 模块化单体架构原则与工程基线](skills/zh-CN/rust-seams-cn/SKILL.md) | 软件架构模型的核心概念、定义、原则与常见误用。 | 0.1.2 |
 | [Java Seams：Spring Boot 模块化单体架构原则与工程基线](skills/zh-CN/java-seams-cn/SKILL.md) | 软件架构模型的核心概念、定义、原则与常见误用。 | 0.1.1 |
+| [领域复刻](skills/zh-CN/replica-domain-cn/SKILL.md) | 软件架构模型的核心概念、定义、原则与常见误用。 | 0.1.0 |
 | [面向智能体的 CLI 工程](skills/zh-CN/agent-dx-cli-cn/SKILL.md) | 以可预测性、纵深防御和上下文效率指导 CLI 设计、审查与重构。 | 0.4.3 |
-| [组件优先的界面设计](skills/zh-CN/component-first-ui-cn/SKILL.md) | 用可复用组件设计产品界面。 | 0.1.0（暂缓发布） |
+| [组件优先的界面设计](skills/zh-CN/component-first-ui-cn/SKILL.md) | 设计产品界面、交互与文案。 | 0.1.0（暂缓发布） |
+| [产品品味](skills/zh-CN/product-taste-cn/SKILL.md) | 设计产品界面、交互与文案。 | 0.2.1 |
 
 <!-- skill-catalog:end -->
 

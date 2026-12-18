@@ -43,8 +43,8 @@ domains:
   interface-design:
     name: Interface Design
     name_zh: 界面设计
-    description: Design product interfaces with reusable components.
-    description_zh: 用可复用组件设计产品界面。
+    description: Design product interfaces, interactions, and copy.
+    description_zh: 设计产品界面、交互与文案。
 skills:
 - id: simplify-java
   path: skills/en/simplify-java
@@ -87,14 +87,16 @@ skills:
   domain: code-readability
   summary: Review or improve code readability. Identify what makes code hard to follow and choose changes that preserve behavior.
   summary_zh: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
-  version: 0.1.0
+  version: 0.1.1
   agents: [codex]
-  marketplaces: []
+  marketplaces: [clawhub]
   distribution: direct-skill
   language: en
   translation_of: code-readability-cn
   clawhub:
-    enabled: false
+    enabled: true
+    categories: [development]
+    topics: [code-readability, code-review, refactoring, software-design]
 - id: code-readability-cn
   path: skills/zh-CN/code-readability-cn
   display_name: 代码可读性
@@ -102,14 +104,16 @@ skills:
   domain: code-readability
   summary: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
   summary_zh: 审查或改善代码可读性，定位阅读障碍，选择保持行为不变的改法。
-  version: 0.1.0
+  version: 0.1.1
   agents: [codex]
-  marketplaces: []
+  marketplaces: [clawhub]
   distribution: direct-skill
   language: zh-CN
   translation_of: code-readability
   clawhub:
-    enabled: false
+    enabled: true
+    categories: [development]
+    topics: [code-readability, code-review, refactoring, software-design]
 - id: concept-model
   path: skills/en/concept-model
   display_name: Working with Concept Modeling
@@ -872,3 +876,83 @@ skills:
   translation_of: component-first-ui
   clawhub:
     enabled: false
+- id: product-taste
+  path: skills/en/product-taste
+  clawhub_url: https://clawhub.ai/agenticweb4/product-taste
+  display_name: Product Taste
+  display_name_zh: 产品品味
+  domain: interface-design
+  subdomains: [product-design, interaction-design, ui-copy, onboarding]
+  summary: Use only when explicitly named. Apply first principles to design a new product, rethink an existing one, or refine a detail. Start with user goals and essential constraints.
+  summary_zh: 仅点名时使用。用第一性原理审视产品设计，从用户目标和必要约束出发，指导从零设计、整体改版与细节打磨。
+  version: 0.2.1
+  agents: [cursor, codex, openclaw]
+  marketplaces: [clawhub]
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  distribution: direct-skill
+  language: en
+  translation_of: product-taste-cn
+  clawhub:
+    enabled: true
+    categories: [creative, development]
+    topics: [product-design, ui-design, interaction-design, ux-writing, onboarding]
+- id: product-taste-cn
+  path: skills/zh-CN/product-taste-cn
+  clawhub_url: https://clawhub.ai/agenticweb4/product-taste-cn
+  display_name: 产品品味
+  display_name_zh: 产品品味
+  domain: interface-design
+  subdomains: [product-design, interaction-design, ui-copy, onboarding]
+  summary: 仅点名时使用。用第一性原理审视产品设计，从用户目标和必要约束出发，指导从零设计、整体改版与细节打磨。
+  summary_zh: 仅点名时使用。用第一性原理审视产品设计，从用户目标和必要约束出发，指导从零设计、整体改版与细节打磨。
+  version: 0.2.1
+  agents: [cursor, codex, openclaw]
+  marketplaces: [clawhub]
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  distribution: direct-skill
+  language: zh-CN
+  translation_of: product-taste
+  clawhub:
+    enabled: true
+    categories: [creative, development]
+    topics: [product-design, ui-design, interaction-design, ux-writing, onboarding]
+- id: replica-domain
+  path: skills/en/replica-domain
+  clawhub_url: https://clawhub.ai/agenticweb4/replica-domain
+  display_name: Replica Domain
+  display_name_zh: 领域复刻
+  domain: software-architecture
+  subdomains: [domain-modeling, hexagonal-architecture, behavioral-equivalence]
+  summary: Derive a domain model from observable behavior, implement it with hexagonal architecture, and verify behavioral equivalence.
+  summary_zh: 从可观察行为推导领域模型，以六边形架构承载，按行为等价性验收。
+  version: 0.1.0
+  agents: [cursor, codex, openclaw]
+  marketplaces: [clawhub]
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  distribution: direct-skill
+  language: en
+  translation_of: replica-domain-cn
+  clawhub:
+    enabled: true
+    categories: [development]
+    topics: [domain-driven-design, hexagonal-architecture, behavioral-equivalence]
+- id: replica-domain-cn
+  path: skills/zh-CN/replica-domain-cn
+  clawhub_url: https://clawhub.ai/agenticweb4/replica-domain-cn
+  display_name: 领域复刻
+  display_name_zh: 领域复刻
+  domain: software-architecture
+  subdomains: [domain-modeling, hexagonal-architecture, behavioral-equivalence]
+  summary: 从可观察行为推导领域模型，以六边形架构承载，按行为等价性验收。
+  summary_zh: 从可观察行为推导领域模型，以六边形架构承载，按行为等价性验收。
+  version: 0.1.0
+  agents: [cursor, codex, openclaw]
+  marketplaces: [clawhub]
+  clawhub_license: MIT-0 on ClawHub; repository source remains Apache-2.0
+  distribution: direct-skill
+  language: zh-CN
+  translation_of: replica-domain
+  clawhub:
+    enabled: true
+    categories: [development]
+    topics: [domain-driven-design, hexagonal-architecture, behavioral-equivalence]

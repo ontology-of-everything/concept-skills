@@ -67,7 +67,9 @@
         "rust-seams",
         "rust-seams-cn",
         "java-seams",
-        "java-seams-cn"
+        "java-seams-cn",
+        "replica-domain",
+        "replica-domain-cn"
       ]
     },
     {
@@ -80,10 +82,12 @@
     },
     {
       "title": "Interface Design",
-      "description": "Design product interfaces with reusable components.",
+      "description": "Design product interfaces, interactions, and copy.",
       "skills": [
         "component-first-ui",
-        "component-first-ui-cn"
+        "component-first-ui-cn",
+        "product-taste",
+        "product-taste-cn"
       ]
     }
   ]
